@@ -120,6 +120,7 @@ Before submitting your suggestions, please review the [Contribution Guidelines](
 - [Ragie](https://www.ragie.ai/) - A fully managed RAG-as-a-Service platform for developers.
 - [Pixee](https://pixee.ai) - Pixeebot finds security and code quality issues in your code and creates merge-ready pull requests with recommended fixes.
 - [SQLAI.ai](https://www.sqlai.ai/) - Generate, fix, explain and optimize SQL. Get data insights and integrate your app with RAG-powered AI generators.
+- [Weflayr](https://weflayr.com/?utm_source=github&utm_medium=listing&utm_campaign=listings&utm_content=awesome-generative-ai) - An AI gateway that benchmarks LLMs on your own calls and routes each call to the model that scored best on similar ones.
 
 ### Playgrounds
 
